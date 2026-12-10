@@ -3,11 +3,9 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
 <title>Dean Industries</title>
 
 <style>
-
 *{
 margin:0;
 padding:0;
@@ -16,54 +14,72 @@ font-family:Segoe UI,Arial,sans-serif;
 }
 
 body{
-background:#ffffff;
+background:#fff;
 color:#222;
 line-height:1.7;
 }
 
 header{
-padding:20px 7%;
+background:white;
 border-bottom:1px solid #e5e5e5;
-background:#fff;
+padding:20px;
+position:sticky;
+top:0;
+z-index:1000;
 }
 
 nav{
 display:flex;
-justify-content:space-between;
 align-items:center;
+justify-content:space-between;
 }
 
 .logo img{
-height:80px;
+height:70px;
 }
 
-nav ul{
-display:flex;
-gap:30px;
-list-style:none;
+.menu-btn{
+background:none;
+border:none;
+font-size:40px;
+cursor:pointer;
+color:#111;
 }
 
-nav a{
+.mobile-menu{
+display:none;
+background:white;
+}
+
+.mobile-menu.show{
+display:block;
+}
+
+.mobile-menu a{
+display:block;
+padding:20px;
 text-decoration:none;
 color:#222;
 font-weight:600;
+border-bottom:1px solid #ececec;
 }
 
-nav a:hover{
+.mobile-menu a:hover{
+background:#f6f6f6;
 color:#6F3C68;
 }
 
 .hero-image{
 width:100%;
-height:550px;
+height:450px;
 object-fit:cover;
 display:block;
 }
 
 .hero{
+padding:80px 40px;
 max-width:1200px;
 margin:auto;
-padding:80px 40px;
 text-align:center;
 }
 
@@ -74,14 +90,13 @@ margin-bottom:35px;
 }
 
 .hero h1{
-font-size:58px;
+font-size:56px;
 margin-bottom:20px;
-color:#111;
 }
 
 .hero p{
 font-size:22px;
-max-width:850px;
+max-width:900px;
 margin:auto;
 color:#555;
 }
@@ -127,64 +142,59 @@ margin-bottom:20px;
 display:grid;
 grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
 gap:25px;
-margin-top:40px;
+margin-top:30px;
 }
 
 .card{
 padding:30px;
-background:#fff;
 border:1px solid #ececec;
 border-radius:10px;
+background:white;
 }
 
 .card h3{
 margin-bottom:10px;
-color:#111;
+}
+
+.credentials{
+background:#f7f7f7;
+}
+
+.credentials ul{
+margin-top:20px;
+padding-left:20px;
+}
+
+.credentials li{
+margin-bottom:10px;
 }
 
 .cta{
 background:#111;
 color:white;
-padding:80px 40px;
 text-align:center;
-}
-
-.cta h2{
-font-size:42px;
-margin-bottom:20px;
+padding:80px 40px;
 }
 
 footer{
 background:#111;
 color:white;
-padding:30px;
 text-align:center;
+padding:25px;
 }
 
 @media(max-width:768px){
 
-nav{
-flex-direction:column;
-gap:20px;
-}
-
-nav ul{
-flex-wrap:wrap;
-justify-content:center;
-}
-
 .hero h1{
-font-size:38px;
+font-size:36px;
 }
 
 .hero-image{
-height:300px;
+height:250px;
 }
 
 }
-
 </style>
-
 </head>
 
 <body>
@@ -193,19 +203,25 @@ height:300px;
 
 <nav>
 
+<button class="menu-btn" onclick="toggleMenu()">
+☰
+</button>
+
 <div class="logo">
-<img src="Dean Industries Frame v3 Transparent.png" alt="Logo">
+<img src="Dean Industries Frame v3 Transparent.png" alt="Dean Industries Logo">
 </div>
 
-<ul>
-<li><a href="index.html">Home</a></li>
-<li><a href="about.html">About</a></li>
-<li><a href="capabilities.html">Services</a></li>
-<li><a href="leadership.html">Leadership</a></li>
-<li><a href="contact.html">Contact</a></li>
-</ul>
-
 </nav>
+
+<div id="mobileMenu" class="mobile-menu">
+
+<a href="index.html">HOME</a>
+<a href="about.html">ABOUT</a>
+<a href="capabilities.html">SERVICES</a>
+<a href="leadership.html">LEADERSHIP</a>
+<a href="contact.html">CONTACT</a>
+
+</div>
 
 </header>
 
@@ -218,17 +234,15 @@ alt="Washington DC Skyline">
 
 <img
 src="Dean Industries Frame v3 Transparent.png"
-alt="Logo"
+alt="Dean Industries Logo"
 class="hero-logo">
 
 <h1>Operational Excellence Through Strategic Support</h1>
 
 <p>
-
 Supporting organizations through executive operations, workforce planning,
 business administration, program coordination, and consulting services that
 help leaders focus on priorities while keeping critical initiatives moving forward.
-
 </p>
 
 <div class="buttons">
@@ -254,24 +268,24 @@ Contact Us
 <div class="card">
 <h3>Executive Operations</h3>
 <p>
-Supporting leadership teams through coordination, planning,
-reporting, communications, and operational support.
+Executive support, reporting, coordination, communications,
+and organizational planning support.
 </p>
 </div>
 
 <div class="card">
-<h3>Workforce Solutions</h3>
+<h3>Workforce Planning</h3>
 <p>
-Recruitment support, workforce planning,
-hiring coordination, and onboarding activities.
+Recruitment support, hiring coordination,
+workforce planning, and onboarding activities.
 </p>
 </div>
 
 <div class="card">
 <h3>Business Operations</h3>
 <p>
-Helping organizations strengthen processes,
-improve workflows, and increase operational efficiency.
+Process improvement, organizational support,
+compliance coordination, and business administration.
 </p>
 </div>
 
@@ -281,16 +295,39 @@ improve workflows, and increase operational efficiency.
 
 <section class="section">
 
-<h2>Built on Experience</h2>
+<h2>Education & Professional Development</h2>
 
+<div class="grid">
+
+<div class="card">
+<h3>Education</h3>
 <p>
-
-Experience supporting executive leadership, workforce initiatives,
-federal contracting environments, compliance-driven operations,
-and organizational administration provides a practical understanding
-of the challenges organizations face every day.
-
+MBA Candidate<br>
+Bachelor of Science in Business Administration<br>
+Associate Degree in Business Management<br>
+Certificate in Paralegal Studies
 </p>
+</div>
+
+<div class="card">
+<h3>Recruiting & HR</h3>
+<p>
+LinkedIn Recruiter Certification<br>
+Corporate Recruiting Professional Certificate<br>
+Human Resource Associate Professional Certificate
+</p>
+</div>
+
+<div class="card">
+<h3>Contracting & Compliance</h3>
+<p>
+Procurement & Sourcing Coursework<br>
+Government Procurement Training<br>
+DCSA Risk Management Training
+</p>
+</div>
+
+</div>
 
 </section>
 
@@ -299,14 +336,12 @@ of the challenges organizations face every day.
 <h2>Ready to Start the Conversation?</h2>
 
 <p>
-
-Whether you're seeking operational support,
-consulting services, or teaming opportunities,
+Whether you're seeking operational support, workforce solutions,
+recruitment support, organizational assistance, or teaming opportunities,
 we welcome the opportunity to connect.
-
 </p>
 
-<br>
+<br><br>
 
 <a href="contact.html" class="button">
 Get In Touch
@@ -319,6 +354,14 @@ Get In Touch
 © 2026 Dean Industries LLC
 
 </footer>
+
+<script>
+
+function toggleMenu() {
+document.getElementById("mobileMenu").classList.toggle("show");
+}
+
+</script>
 
 </body>
 </html>
