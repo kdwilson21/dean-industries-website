@@ -12,21 +12,19 @@
 margin:0;
 padding:0;
 box-sizing:border-box;
-font-family:Arial,Helvetica,sans-serif;
+font-family:Segoe UI, Arial, sans-serif;
 }
 
 body{
 background:#ffffff;
-color:#333;
-line-height:1.6;
+color:#1a1a1a;
+line-height:1.7;
 }
 
 header{
-background:#111111;
-padding:15px 50px;
-position:sticky;
-top:0;
-z-index:100;
+padding:25px 7%;
+background:white;
+border-bottom:1px solid #e5e5e5;
 }
 
 nav{
@@ -36,140 +34,122 @@ align-items:center;
 }
 
 .logo img{
-height:85px;
-width:auto;
+height:90px;
 }
 
 nav ul{
 display:flex;
 list-style:none;
-gap:25px;
+gap:30px;
 }
 
 nav a{
-color:white;
 text-decoration:none;
+color:#1a1a1a;
 font-weight:600;
 }
 
 .hero{
-background:white;
-color:#111111;
+padding:100px 7%;
 text-align:center;
-padding:100px 20px;
 }
 
 .hero-logo{
-width:400px;
-max-width:90%;
-margin-bottom:30px;
+max-width:500px;
+width:100%;
+margin-bottom:35px;
 }
 
 .hero h1{
-font-size:52px;
+font-size:60px;
+font-weight:700;
 margin-bottom:20px;
+color:#111;
 }
 
 .hero p{
-font-size:22px;
 max-width:900px;
 margin:auto;
+font-size:21px;
+color:#555;
 }
 
-.btn{
+.button{
 display:inline-block;
-margin-top:30px;
-background:#74406D;
-color:white;
-padding:15px 30px;
-text-decoration:none;
-border-radius:5px;
-font-weight:bold;
-}
-
-.wosb-banner{
+margin-top:35px;
+padding:16px 36px;
 background:#6F3C68;
 color:white;
+text-decoration:none;
+border-radius:6px;
+font-weight:600;
+}
+
+.statement{
+background:#f8f8f8;
+padding:70px 7%;
 text-align:center;
-padding:25px;
+}
+
+.statement h2{
+font-size:40px;
+margin-bottom:20px;
 }
 
 .section{
-max-width:1200px;
-margin:auto;
-padding:80px 40px;
+padding:90px 7%;
 }
 
-.section-title{
-font-size:38px;
-text-align:center;
-margin-bottom:30px;
-color:#0F2744;
+.section h2{
+font-size:42px;
+margin-bottom:20px;
 }
 
-.about{
-background:#f5f7fa;
-}
-
-.cards{
+.grid{
 display:grid;
 grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
-gap:25px;
+gap:30px;
+margin-top:40px;
 }
 
 .card{
-background:white;
-padding:25px;
+padding:30px;
+border:1px solid #e5e5e5;
 border-radius:10px;
-box-shadow:0 3px 10px rgba(0,0,0,.08);
+background:white;
 }
 
 .card h3{
-color:#0F2744;
-margin-bottom:10px;
-}
-
-.markets{
-background:#fafafa;
-}
-
-.markets ul{
-max-width:600px;
-margin:auto;
-font-size:20px;
-}
-
-.markets li{
-margin-bottom:10px;
+margin-bottom:15px;
 }
 
 .leadership{
-background:#0F2744;
+background:#111;
 color:white;
 text-align:center;
 }
 
-.image-placeholder{
-background:#f2f2f2;
-border:3px dashed #ccc;
-padding:60px;
-text-align:center;
-margin-top:20px;
+.placeholder{
+margin-top:40px;
+padding:80px;
+border:3px dashed #ddd;
 border-radius:10px;
-}
-
-.contact{
 text-align:center;
+color:#777;
 }
 
 footer{
-background:#0F2744;
+background:#111;
 color:white;
+padding:40px;
 text-align:center;
-padding:30px;
 }
 
 @media(max-width:768px){
+
+.hero h1{
+font-size:38px;
+}
 
 nav{
 flex-direction:column;
@@ -181,13 +161,10 @@ flex-wrap:wrap;
 justify-content:center;
 }
 
-.hero h1{
-font-size:36px;
-}
-
 }
 
 </style>
+
 </head>
 
 <body>
@@ -197,8 +174,7 @@ font-size:36px;
 <nav>
 
 <div class="logo">
-<img src="Dean Industries Frame v3 Transparent.png"
-alt="Dean Industries Logo">
+<img src="Dean Industries Frame v3 Transparent.png" alt="Dean Industries Logo">
 </div>
 
 <ul>
@@ -218,193 +194,171 @@ alt="Dean Industries Logo">
 alt="Dean Industries Logo"
 class="hero-logo">
 
-<h1>Helping Organizations Transform Strategy Into Results</h1>
+<h1>Strategic Solutions. Meaningful Impact.</h1>
 
 <p>
 
-Dean Industries is a women-owned management consulting firm supporting
-federal agencies, state and local governments, nonprofit organizations,
-and commercial clients through strategic planning, program management,
-organizational transformation, and executive advisory services.
+Dean Industries is a women-owned management consulting firm helping
+government, commercial, and mission-driven organizations navigate complexity,
+strengthen performance, and achieve strategic objectives through practical,
+results-focused solutions.
 
 </p>
 
-<a href="#contact" class="btn">Connect With Us</a>
+<a href="#contact" class="button">Connect With Us</a>
 
 </section>
 
-<section class="wosb-banner">
+<section class="statement">
 
-<h2>Proudly Women-Owned</h2>
+<h2>Women-Owned. Mission-Focused.</h2>
 
 <p>
-Management Consulting • Government Contracting • Strategic Partnerships
+
+Dean Industries is committed to delivering thoughtful consulting,
+trusted partnerships, and measurable results for organizations
+facing today's most complex challenges.
+
 </p>
 
 </section>
 
-<section id="about" class="section about">
+<section class="section" id="about">
 
-<h2 class="section-title">About Dean Industries</h2>
+<h2>About Dean Industries</h2>
 
 <p>
 
-Dean Industries was founded to help organizations solve complex
-challenges, improve operational performance, and achieve strategic
-objectives through practical, innovative, and results-driven solutions.
+Founded by Kwe'Niesha Dean, Dean Industries was established to provide
+high-quality management consulting and advisory services that help organizations
+operate more effectively, execute strategic initiatives, and achieve sustainable success.
+
+</p>
+
+</section>
+
+<section class="section" id="capabilities">
+
+<h2>Core Capabilities</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>Strategic Planning</h3>
+<p>Developing actionable strategies aligned with organizational objectives.</p>
+</div>
+
+<div class="card">
+<h3>Program Management</h3>
+<p>Supporting the planning, execution, and oversight of key initiatives.</p>
+</div>
+
+<div class="card">
+<h3>Executive Advisory Services</h3>
+<p>Providing strategic guidance and executive-level support.</p>
+</div>
+
+<div class="card">
+<h3>Organizational Transformation</h3>
+<p>Improving performance, operations, and change implementation.</p>
+</div>
+
+<div class="card">
+<h3>Change Management</h3>
+<p>Helping organizations navigate growth, transition, and modernization.</p>
+</div>
+
+<div class="card">
+<h3>Business Development</h3>
+<p>Supporting growth initiatives, strategic relationships, and partnerships.</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="section" id="markets">
+
+<h2>Markets Served</h2>
+
+<p>
+
+Dean Industries supports organizations across:
 
 </p>
 
 <br>
 
-<p>
-
-Our mission is to provide trusted consulting services that support
-mission success, organizational effectiveness, and sustainable growth.
-
-</p>
-
-</section>
-
-<section id="capabilities" class="section">
-
-<h2 class="section-title">Core Capabilities</h2>
-
-<div class="cards">
-
-<div class="card">
-<h3>Strategic Planning</h3>
-<p>Developing actionable strategies aligned with mission and business goals.</p>
-</div>
-
-<div class="card">
-<h3>Program Management</h3>
-<p>Supporting the planning, coordination, and execution of critical initiatives.</p>
-</div>
-
-<div class="card">
-<h3>Organizational Transformation</h3>
-<p>Improving organizational performance and operational effectiveness.</p>
-</div>
-
-<div class="card">
-<h3>Executive Advisory Services</h3>
-<p>Providing strategic guidance and leadership support.</p>
-</div>
-
-<div class="card">
-<h3>Change Management</h3>
-<p>Facilitating organizational change and stakeholder engagement.</p>
-</div>
-
-<div class="card">
-<h3>Business Development</h3>
-<p>Supporting strategic growth and partnership development.</p>
-</div>
-
-</div>
-
-</section>
-
-<section class="section">
-
-<h2 class="section-title">Government Contracting Focus</h2>
-
-<p style="text-align:center; max-width:900px; margin:auto;">
-
-Dean Industries is actively pursuing opportunities to support
-federal, state, and local government agencies through consulting,
-program support, strategic planning, business operations,
-organizational transformation, and management services.
-
-</p>
-
-</section>
-
-<section id="markets" class="section markets">
-
-<h2 class="section-title">Markets Served</h2>
-
 <ul>
 <li>Federal Government</li>
 <li>State & Local Government</li>
 <li>Commercial Organizations</li>
-<li>Nonprofit Organizations</li>
+<li>Mission-Driven Organizations</li>
 </ul>
 
 </section>
 
 <section class="section">
 
-<h2 class="section-title">Future Projects & Insights</h2>
+<h2>Government Contracting Focus</h2>
 
-<div class="cards">
+<p>
 
-<div class="card">
-<h3>Project Spotlight</h3>
-<p>Future client success stories and project highlights.</p>
-</div>
+Dean Industries actively pursues opportunities to provide consulting,
+program support, strategic planning, and operational improvement services
+to government agencies and partner organizations.
 
-<div class="card">
-<h3>Thought Leadership</h3>
-<p>Industry insights, organizational strategy, and consulting resources.</p>
-</div>
-
-<div class="card">
-<h3>Government Contracting</h3>
-<p>Contracting updates, teaming opportunities, and procurement insights.</p>
-</div>
-
-</div>
-
-<div class="image-placeholder">
-
-Future Photos, Team Images, Client Graphics, Capability Statement Downloads,
-and Company Media Will Be Added Here.
-
-</div>
+</p>
 
 </section>
 
 <section class="leadership section">
 
-<h2>Women-Owned Leadership</h2>
-
-<br>
+<h2>Leadership</h2>
 
 <p>
 
-Dean Industries is proudly women-owned and led by
-Kwe'Niesha Dean, Founder, CEO & President.
+Kwe'Niesha Dean<br>
+Founder, CEO & President
 
 </p>
 
 </section>
 
-<section id="contact" class="section contact">
+<section class="section">
 
-<h2 class="section-title">Connect With Us</h2>
+<h2>Future Projects & Insights</h2>
+
+<div class="placeholder">
+
+Future Photos, Client Success Stories, Capability Statements,
+Project Highlights, Team Images, and Industry Insights Will Be Added Here.
+
+</div>
+
+</section>
+
+<section class="section" id="contact">
+
+<h2>Connect With Us</h2>
 
 <p>
 
-Interested in government contracting opportunities, strategic partnerships,
-or consulting support?
+Interested in consulting support, teaming opportunities, or strategic partnerships?
 
 </p>
 
 <br>
 
 <p>
-Website: www.dean-industries.com
+www.dean-industries.com
 </p>
 
 </section>
 
 <footer>
 
-<p>
 © 2026 Dean Industries LLC. All Rights Reserved.
-</p>
 
 </footer>
 
