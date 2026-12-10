@@ -1,67 +1,103 @@
+
 <!DOCTYPE html>
 <html>
 <head>
-<title>About</title>
+    <title>About | Dean Industries</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-<h1>About</h1>
+<header class="site-header">
+    <nav class="top-nav">
 
-<p>
+        <button
+            class="menu-btn"
+            id="menuBtn"
+            onclick="toggleMenu()"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+            aria-controls="mobileMenu">
+            ☰
+        </button>
 
-Organizations often struggle because priorities compete for attention, resources are stretched, and critical initiatives lack the operational structure needed to move forward successfully.
+        <a href="index.html" class="logo">
+            <img src="Dean Industries Frame v3 Transparent.png"
+                 alt="Dean Industries Logo">
+        </a>
 
-</p>
+        <div class="nav-spacer"></div>
 
-<p>
+    </nav>
 
-Built on experience supporting executive leadership, workforce initiatives, business operations, and federally contracted environments, the firm helps organizations create structure, improve coordination, strengthen processes, and execute strategic priorities.
+    <div id="mobileMenu" class="mobile-menu">
+        <a href="index.html">HOME</a>
+        <a href="capabilities.html">SERVICES</a>
+        <a href="about.html">ABOUT US</a>
+        <a href="leadership.html">LEADERSHIP</a>
+        <a href="contact.html">CONTACT</a>
+    </div>
+</header>
 
-</p>
+<main>
 
-<p>
+    <h1>About</h1>
 
-The focus is straightforward: help clients work smarter, operate more effectively, and achieve meaningful results through practical solutions and trusted support.
+    <p>
+        Organizations often struggle because priorities compete for attention,
+        resources are stretched, and critical initiatives lack the operational
+        structure needed to move forward successfully.
+    </p>
 
-</p>
+    <p>
+        Built on experience supporting executive leadership, workforce initiatives,
+        business operations, and federally contracted environments, the firm helps
+        organizations create structure, improve coordination, strengthen processes,
+        and execute strategic priorities.
+    </p>
 
-<h2>Why We Exist</h2>
+    <p>
+        The focus is straightforward: help clients work smarter, operate more
+        effectively, and achieve meaningful results through practical solutions
+        and trusted support.
+    </p>
 
-<p>
+    <h2>Why We Exist</h2>
 
-Success requires more than a plan. It requires execution, accountability, coordination, and the ability to adapt when priorities change.
+    <p>
+        Success requires more than a plan. It requires execution, accountability,
+        coordination, and the ability to adapt when priorities change.
+    </p>
 
-</p>
+    <p>
+        Our purpose is to help organizations bridge the gap between planning and
+        execution while strengthening the systems, processes, and operations
+        that support long-term success.
+    </p>
 
-<p>
+    <h2>What We Believe</h2>
 
-Our purpose is to help organizations bridge the gap between planning and execution while strengthening the systems, processes, and operations that support long-term success.
+    <ul>
+        <li>Execution creates results.</li>
+        <li>Strong operations support strong organizations.</li>
+        <li>People, processes, and leadership must work together.</li>
+        <li>Relationships are built through trust, consistency, and accountability.</li>
+        <li>Improvement is an ongoing process, not a one-time initiative.</li>
+    </ul>
 
-</p>
+    <h2>Women-Owned Leadership</h2>
 
-<h2>What We Believe</h2>
+    <p>
+        As a women-owned business, we bring diverse perspectives, practical
+        experience, and a commitment to helping clients navigate change,
+        improve operations, and move strategic priorities forward.
+    </p>
 
-<ul>
+</main>
 
-<li>Execution creates results.</li>
-
-<li>Strong operations support strong organizations.</li>
-
-<li>People, processes, and leadership must work together.</li>
-
-<li>Relationships are built through trust, consistency, and accountability.</li>
-
-<li>Improvement is an ongoing process, not a one-time initiative.</li>
-
-</ul>
-
-<h2>Women-Owned Leadership</h2>
-
-<p>
-
-As a women-owned business, we bring diverse perspectives, practical experience, and a commitment to helping clients navigate change, improve operations, and move strategic priorities forward.
-
-</p>
+<script src="script.js"></script>
 
 </body>
 </html>
