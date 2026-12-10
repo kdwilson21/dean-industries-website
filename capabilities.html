@@ -1,73 +1,326 @@
+
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-<title>Capabilities</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore the management consulting capabilities of Dean Industries LLC.">
+
+  <title>Capabilities | Dean Industries</title>
+
+  <link rel="stylesheet" href="/navigation.css">
+  <script src="/navigation.js" defer></script>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      color: #25232a;
+      background: #ffffff;
+      line-height: 1.7;
+    }
+
+    .capabilities-hero {
+      position: relative;
+      padding: 105px 24px 95px;
+      text-align: center;
+      color: #ffffff;
+      background:
+        linear-gradient(rgba(15, 13, 19, 0.82), rgba(15, 13, 19, 0.88)),
+        url("/images/Elevated Cityscape View of Downtown Washington DC with Office and Government Buildings Stock Image - Image of urban, cityscape_.jpg");
+      background-size: cover;
+      background-position: center;
+    }
+
+    .hero-content {
+      max-width: 850px;
+      margin: 0 auto;
+    }
+
+    .eyebrow {
+      color: #c49abd;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      margin-bottom: 15px;
+    }
+
+    .capabilities-hero h1 {
+      margin: 0 0 20px;
+      font-size: clamp(38px, 6vw, 58px);
+      line-height: 1.15;
+      letter-spacing: -1px;
+    }
+
+    .capabilities-hero p {
+      max-width: 760px;
+      margin: 0 auto;
+      color: #e5e1e7;
+      font-size: 17px;
+    }
+
+    .accent-line {
+      width: 65px;
+      height: 4px;
+      margin: 27px auto 0;
+      background: #8b5482;
+    }
+
+    .capabilities-section {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 85px 28px 95px;
+    }
+
+    .section-heading {
+      max-width: 750px;
+      margin: 0 auto 48px;
+      text-align: center;
+    }
+
+    .section-heading h2 {
+      margin: 0 0 12px;
+      color: #211e25;
+      font-size: 32px;
+      line-height: 1.25;
+    }
+
+    .section-heading p {
+      margin: 0;
+      color: #69646d;
+      font-size: 16px;
+    }
+
+    .capabilities-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 24px;
+    }
+
+    .capability-card {
+      padding: 32px;
+      background: #ffffff;
+      border: 1px solid #e9e5eb;
+      border-top: 4px solid #75466e;
+      border-radius: 5px;
+      box-shadow: 0 8px 25px rgba(25, 18, 29, 0.045);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .capability-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 13px 30px rgba(25, 18, 29, 0.09);
+    }
+
+    .capability-number {
+      display: block;
+      margin-bottom: 13px;
+      color: #8b5482;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 2px;
+    }
+
+    .capability-card h2 {
+      margin: 0 0 13px;
+      color: #29252d;
+      font-size: 21px;
+      line-height: 1.35;
+    }
+
+    .capability-card p {
+      margin: 0;
+      color: #68636d;
+      font-size: 15px;
+    }
+
+    .capabilities-cta {
+      padding: 65px 24px;
+      text-align: center;
+      color: #ffffff;
+      background: #211d25;
+    }
+
+    .capabilities-cta h2 {
+      margin: 0 0 12px;
+      font-size: 30px;
+    }
+
+    .capabilities-cta p {
+      max-width: 650px;
+      margin: 0 auto 25px;
+      color: #ded8e1;
+    }
+
+    .cta-link {
+      display: inline-block;
+      padding: 12px 28px;
+      color: #ffffff;
+      background: #75466e;
+      border: 1px solid #95668c;
+      border-radius: 3px;
+      font-size: 14px;
+      font-weight: 700;
+      text-decoration: none;
+      transition: background 0.2s ease;
+    }
+
+    .cta-link:hover {
+      background: #89577f;
+    }
+
+    footer {
+      padding: 25px 20px;
+      color: #bcb6c1;
+      background: #151319;
+      text-align: center;
+      font-size: 13px;
+    }
+
+    @media (max-width: 700px) {
+      .capabilities-hero {
+        padding: 75px 22px;
+      }
+
+      .capabilities-section {
+        padding: 60px 20px;
+      }
+
+      .capabilities-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .capability-card {
+        padding: 26px;
+      }
+
+      .section-heading h2 {
+        font-size: 27px;
+      }
+    }
+  </style>
 </head>
+
 <body>
 
-<h1>Capabilities</h1>
+  <div id="site-header"></div>
 
-<p>
+  <main>
+    <section class="capabilities-hero">
+      <div class="hero-content">
+        <div class="eyebrow">Dean Industries LLC</div>
+        <h1>Our Capabilities</h1>
+        <p>
+          Our services focus on helping organizations improve operational
+          effectiveness, support leadership initiatives, strengthen workforce
+          efforts, and execute strategic priorities.
+        </p>
+        <div class="accent-line"></div>
+      </div>
+    </section>
 
-Our services focus on helping organizations improve operational effectiveness, support leadership initiatives, strengthen workforce efforts, and execute strategic priorities.
+    <section class="capabilities-section">
+      <div class="section-heading">
+        <h2>How We Support Organizations</h2>
+        <p>
+          Practical business and management support designed to strengthen
+          organizational operations and help execute priorities.
+        </p>
+      </div>
 
-</p>
+      <div class="capabilities-grid">
 
-<h2>Executive Operations Support</h2>
+        <article class="capability-card">
+          <span class="capability-number">01</span>
+          <h2>Executive Operations Support</h2>
+          <p>
+            Providing executive-level coordination, meeting preparation,
+            reporting support, leadership communication assistance, and
+            operational planning support for organizational leaders.
+          </p>
+        </article>
 
-<p>
+        <article class="capability-card">
+          <span class="capability-number">02</span>
+          <h2>Workforce Planning &amp; Recruitment Support</h2>
+          <p>
+            Supporting recruitment activities, workforce planning efforts,
+            hiring coordination, applicant evaluation, onboarding activities,
+            and staffing initiatives.
+          </p>
+        </article>
 
-Providing executive-level coordination, meeting preparation, reporting support, leadership communication assistance, and operational planning support for organizational leaders.
+        <article class="capability-card">
+          <span class="capability-number">03</span>
+          <h2>Human Resources Operations</h2>
+          <p>
+            Supporting policy development, records management, onboarding
+            processes, compliance activities, documentation management, and
+            workforce administration.
+          </p>
+        </article>
 
-</p>
+        <article class="capability-card">
+          <span class="capability-number">04</span>
+          <h2>Strategic Planning &amp; Organizational Support</h2>
+          <p>
+            Assisting organizations in identifying priorities, aligning
+            resources, strengthening workflows, and improving operational
+            efficiency.
+          </p>
+        </article>
 
-<h2>Workforce Planning & Recruitment Support</h2>
+        <article class="capability-card">
+          <span class="capability-number">05</span>
+          <h2>Program &amp; Project Coordination</h2>
+          <p>
+            Supporting the coordination of projects, tracking deliverables,
+            maintaining documentation, facilitating communication, and
+            supporting successful initiative execution.
+          </p>
+        </article>
 
-<p>
+        <article class="capability-card">
+          <span class="capability-number">06</span>
+          <h2>Contract &amp; Proposal Support</h2>
+          <p>
+            Supporting RFI, RFQ, RFP, and contract-related activities through
+            research, documentation management, coordination, compliance
+            support, and administrative assistance.
+          </p>
+        </article>
 
-Supporting recruitment activities, workforce planning efforts, hiring coordination, applicant evaluation, onboarding activities, and staffing initiatives.
+        <article class="capability-card">
+          <span class="capability-number">07</span>
+          <h2>Business Operations Support</h2>
+          <p>
+            Helping organizations improve internal operations, strengthen
+            administrative systems, organize information, and support
+            leadership decision-making.
+          </p>
+        </article>
 
-</p>
+      </div>
+    </section>
 
-<h2>Human Resources Operations</h2>
+    <section class="capabilities-cta">
+      <h2>Let's Discuss Your Organization's Needs</h2>
+      <p>
+        Contact Dean Industries to learn more about our consulting services,
+        strategic partnerships, and business support capabilities.
+      </p>
+      <a class="cta-link" href="/contact.html">Contact Us</a>
+    </section>
+  </main>
 
-<p>
-
-Supporting policy development, records management, onboarding processes, compliance activities, documentation management, and workforce administration.
-
-</p>
-
-<h2>Strategic Planning & Organizational Support</h2>
-
-<p>
-
-Assisting organizations in identifying priorities, aligning resources, strengthening workflows, and improving operational efficiency.
-
-</p>
-
-<h2>Program & Project Coordination</h2>
-
-<p>
-
-Supporting the coordination of projects, tracking deliverables, maintaining documentation, facilitating communication, and supporting successful initiative execution.
-
-</p>
-
-<h2>Contract & Proposal Support</h2>
-
-<p>
-
-Supporting RFI, RFQ, RFP, and contract-related activities through research, documentation management, coordination, compliance support, and administrative assistance.
-
-</p>
-
-<h2>Business Operations Support</h2>
-
-<p>
-
-Helping organizations improve internal operations, strengthen administrative systems, organize information, and support leadership decision-making.
-
-</p>
+  <footer>
+    © 2026 Dean Industries LLC. All Rights Reserved.
+  </footer>
 
 </body>
 </html>
