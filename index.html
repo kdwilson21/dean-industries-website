@@ -3,7 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Dean Industries LLC</title>
+
+<title>Dean Industries</title>
 
 <style>
 
@@ -11,21 +12,21 @@
 margin:0;
 padding:0;
 box-sizing:border-box;
-font-family: Arial, Helvetica, sans-serif;
+font-family:Arial,Helvetica,sans-serif;
 }
 
 body{
-line-height:1.6;
-color:#333;
 background:#ffffff;
+color:#333;
+line-height:1.6;
 }
 
 header{
 background:#0F2744;
-color:white;
-padding:20px 60px;
+padding:15px 50px;
 position:sticky;
 top:0;
+z-index:100;
 }
 
 nav{
@@ -34,15 +35,15 @@ justify-content:space-between;
 align-items:center;
 }
 
-.logo{
-font-size:28px;
-font-weight:bold;
+.logo img{
+height:85px;
+width:auto;
 }
 
 nav ul{
 display:flex;
-gap:25px;
 list-style:none;
+gap:25px;
 }
 
 nav a{
@@ -52,13 +53,16 @@ font-weight:600;
 }
 
 .hero{
-background:linear-gradient(rgba(15,39,68,.85),rgba(15,39,68,.85)),
-url("https://images.unsplash.com/photo-1454165804606-c3d57bc86b40");
-background-size:cover;
-background-position:center;
+background:#0F2744;
 color:white;
 text-align:center;
-padding:120px 30px;
+padding:100px 20px;
+}
+
+.hero-logo{
+width:400px;
+max-width:90%;
+margin-bottom:30px;
 }
 
 .hero h1{
@@ -75,39 +79,48 @@ margin:auto;
 .btn{
 display:inline-block;
 margin-top:30px;
-padding:15px 30px;
-background:#B68D40;
+background:#74406D;
 color:white;
+padding:15px 30px;
 text-decoration:none;
 border-radius:5px;
 font-weight:bold;
 }
 
+.wosb-banner{
+background:#74406D;
+color:white;
+text-align:center;
+padding:25px;
+}
+
 .section{
-padding:80px 40px;
 max-width:1200px;
 margin:auto;
+padding:80px 40px;
 }
 
 .section-title{
 font-size:38px;
-margin-bottom:20px;
-color:#0F2744;
 text-align:center;
+margin-bottom:30px;
+color:#0F2744;
+}
+
+.about{
+background:#f5f7fa;
 }
 
 .cards{
 display:grid;
 grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
 gap:25px;
-margin-top:40px;
 }
 
 .card{
-padding:30px;
-border:1px solid #ddd;
+background:white;
+padding:25px;
 border-radius:10px;
-background:#fff;
 box-shadow:0 3px 10px rgba(0,0,0,.08);
 }
 
@@ -116,12 +129,8 @@ color:#0F2744;
 margin-bottom:10px;
 }
 
-.about{
-background:#f4f6f9;
-}
-
 .markets{
-background:#f9fafc;
+background:#fafafa;
 }
 
 .markets ul{
@@ -131,14 +140,22 @@ font-size:20px;
 }
 
 .markets li{
-margin-bottom:15px;
+margin-bottom:10px;
 }
 
-.women-owned{
+.leadership{
 background:#0F2744;
 color:white;
 text-align:center;
-padding:80px 30px;
+}
+
+.image-placeholder{
+background:#f2f2f2;
+border:3px dashed #ccc;
+padding:60px;
+text-align:center;
+margin-top:20px;
+border-radius:10px;
 }
 
 .contact{
@@ -150,14 +167,13 @@ background:#0F2744;
 color:white;
 text-align:center;
 padding:30px;
-margin-top:60px;
 }
 
 @media(max-width:768px){
 
 nav{
 flex-direction:column;
-gap:15px;
+gap:20px;
 }
 
 nav ul{
@@ -180,7 +196,10 @@ font-size:36px;
 
 <nav>
 
-<div class="logo">Dean Industries LLC</div>
+<div class="logo">
+<img src="Dean Industries Frame v3 Transparent.png"
+alt="Dean Industries Logo">
+</div>
 
 <ul>
 <li><a href="#about">About</a></li>
@@ -195,14 +214,32 @@ font-size:36px;
 
 <section class="hero">
 
-<h1>Strategic Solutions for Government and Industry</h1>
+<img src="Dean Industries Frame v3 Transparent.png"
+alt="Dean Industries Logo"
+class="hero-logo">
+
+<h1>Helping Organizations Transform Strategy Into Results</h1>
 
 <p>
-Women-Owned Management Consulting Firm Supporting Federal Agencies,
-State & Local Governments, and Commercial Organizations.
+
+Dean Industries is a women-owned management consulting firm supporting
+federal agencies, state and local governments, nonprofit organizations,
+and commercial clients through strategic planning, program management,
+organizational transformation, and executive advisory services.
+
 </p>
 
-<a href="#contact" class="btn">Contact Us</a>
+<a href="#contact" class="btn">Connect With Us</a>
+
+</section>
+
+<section class="wosb-banner">
+
+<h2>Proudly Women-Owned</h2>
+
+<p>
+Management Consulting • Government Contracting • Strategic Partnerships
+</p>
 
 </section>
 
@@ -211,13 +248,20 @@ State & Local Governments, and Commercial Organizations.
 <h2 class="section-title">About Dean Industries</h2>
 
 <p>
-Dean Industries LLC is a women-owned management consulting firm dedicated to helping organizations navigate complexity, strengthen operational performance, and achieve strategic objectives through practical and results-driven solutions.
+
+Dean Industries was founded to help organizations solve complex
+challenges, improve operational performance, and achieve strategic
+objectives through practical, innovative, and results-driven solutions.
+
 </p>
 
 <br>
 
 <p>
-We provide strategic planning, program management, executive advisory services, organizational transformation, change management, and business development support to public and private sector clients.
+
+Our mission is to provide trusted consulting services that support
+mission success, organizational effectiveness, and sustainable growth.
+
 </p>
 
 </section>
@@ -230,35 +274,50 @@ We provide strategic planning, program management, executive advisory services, 
 
 <div class="card">
 <h3>Strategic Planning</h3>
-<p>Developing actionable strategies that align organizational goals with mission requirements.</p>
+<p>Developing actionable strategies aligned with mission and business goals.</p>
 </div>
 
 <div class="card">
 <h3>Program Management</h3>
-<p>Supporting the planning, coordination, and execution of programs and initiatives.</p>
+<p>Supporting the planning, coordination, and execution of critical initiatives.</p>
 </div>
 
 <div class="card">
 <h3>Organizational Transformation</h3>
-<p>Improving operational effectiveness and organizational performance.</p>
+<p>Improving organizational performance and operational effectiveness.</p>
 </div>
 
 <div class="card">
 <h3>Executive Advisory Services</h3>
-<p>Providing leadership support, strategic guidance, and decision-making assistance.</p>
+<p>Providing strategic guidance and leadership support.</p>
 </div>
 
 <div class="card">
 <h3>Change Management</h3>
-<p>Facilitating organizational change and stakeholder engagement efforts.</p>
+<p>Facilitating organizational change and stakeholder engagement.</p>
 </div>
 
 <div class="card">
 <h3>Business Development</h3>
-<p>Supporting growth initiatives, teaming opportunities, and strategic partnerships.</p>
+<p>Supporting strategic growth and partnership development.</p>
 </div>
 
 </div>
+
+</section>
+
+<section class="section">
+
+<h2 class="section-title">Government Contracting Focus</h2>
+
+<p style="text-align:center; max-width:900px; margin:auto;">
+
+Dean Industries is actively pursuing opportunities to support
+federal, state, and local government agencies through consulting,
+program support, strategic planning, business operations,
+organizational transformation, and management services.
+
+</p>
 
 </section>
 
@@ -275,21 +334,49 @@ We provide strategic planning, program management, executive advisory services, 
 
 </section>
 
-<section class="women-owned">
+<section class="section">
+
+<h2 class="section-title">Future Projects & Insights</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Project Spotlight</h3>
+<p>Future client success stories and project highlights.</p>
+</div>
+
+<div class="card">
+<h3>Thought Leadership</h3>
+<p>Industry insights, organizational strategy, and consulting resources.</p>
+</div>
+
+<div class="card">
+<h3>Government Contracting</h3>
+<p>Contracting updates, teaming opportunities, and procurement insights.</p>
+</div>
+
+</div>
+
+<div class="image-placeholder">
+
+Future Photos, Team Images, Client Graphics, Capability Statement Downloads,
+and Company Media Will Be Added Here.
+
+</div>
+
+</section>
+
+<section class="leadership section">
 
 <h2>Women-Owned Leadership</h2>
 
 <br>
 
 <p>
-Dean Industries LLC is proudly women-owned and led by
+
+Dean Industries is proudly women-owned and led by
 Kwe'Niesha Dean, Founder, CEO & President.
-</p>
 
-<br>
-
-<p>
-We are committed to building strong partnerships and delivering innovative solutions that help clients achieve meaningful and measurable results.
 </p>
 
 </section>
@@ -299,15 +386,27 @@ We are committed to building strong partnerships and delivering innovative solut
 <h2 class="section-title">Connect With Us</h2>
 
 <p>
-Interested in teaming opportunities, consulting support, or government contracting partnerships?
+
+Interested in government contracting opportunities, strategic partnerships,
+or consulting support?
+
 </p>
 
 <br>
 
 <p>
-Email: info@dean-industries.com
-</p>
-
-<p>
 Website: www.dean-industries.com
 </p>
+
+</section>
+
+<footer>
+
+<p>
+© 2026 Dean Industries LLC. All Rights Reserved.
+</p>
+
+</footer>
+
+</body>
+</html>
